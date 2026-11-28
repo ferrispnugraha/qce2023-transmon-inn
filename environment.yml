@@ -1,0 +1,14 @@
+name: qce2023
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy<2
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - tqdm
+  - pip
+  - pip:
+      - torch>=2.0

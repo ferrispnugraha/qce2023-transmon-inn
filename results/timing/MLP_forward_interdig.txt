@@ -1,0 +1,5 @@
+Average time: 999.0us
+Standard deviation: 0.0us
+Minimum time: 999us
+Maximum time: 999us
+999

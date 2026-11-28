@@ -1,0 +1,5 @@
+Average time: 1000.0us
+Standard deviation: 0.0us
+Minimum time: 1000us
+Maximum time: 1000us
+1000
