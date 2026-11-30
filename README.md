@@ -45,8 +45,10 @@ MLP         1.00 ms       1.48%       0.63%
 INN          20.8 s       0.45%       0.12%
 ```
 
-Times are measured on the interdigitated transmon. The MAPE columns are the
-interdigitated results; the script also prints the other two qubit types.
+Times are measured on the interdigitated transmon, on a 12th Gen Intel Core
+i7-12700H running Windows 11, with ANSYS Electromagnetics Suite 2022 R2 and
+Python 3.9.13. The MAPE columns are the interdigitated results; the script also
+prints the other two qubit types.
 
 ## Retraining
 
@@ -69,7 +71,8 @@ ANSYS verification is in `results/verify/`.
 four geometry columns and `fQ`; the capacitance matrix, alpha, EC, T1 and T2 in
 the same file are not used. The designs come from a grid over the geometry
 parameters (4 to 10 values per parameter, 63-95% of the grid filled), simulated
-with Qiskit Metal and Ansys Q3D, and reduced to fQ with LOM analysis.
+with Qiskit Metal and Ansys Q3D (ANSYS Electromagnetics Suite 2022 R2), and
+reduced to fQ with LOM analysis.
 
 ## Layout
 

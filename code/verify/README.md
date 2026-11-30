@@ -13,6 +13,10 @@ scqubits
 pyEPR
 ```
 
+The results in this repository were produced with **ANSYS Electromagnetics
+Suite 2022 R2** (Q3D Extractor) on Windows 11, Qiskit Metal as bundled in the
+original project (2023), scqubits, and Python 3.9.13.
+
 Neither package is part of `environment.yml`, and Ansys is commercial, so this
 step cannot be reproduced without those. The scripts are included so the
 procedure is documented.
