@@ -1,14 +1,3 @@
-# Machine learning based predictive modeling for designing transmon superconducting qubits
-
-Code for the IEEE Quantum Week 2023 paper
-[*Machine learning-based predictive modeling for designing transmon superconducting qubits*](https://doi.org/10.1109/QCE57702.2023.00154).
-
-We train an invertible neural network (INN) that maps four geometry parameters of
-a transmon to its qubit frequency fQ. Since the network is invertible, the same
-model also runs backwards: fix fQ, draw latent vectors, and it returns designs
-that would produce that frequency. We compare it with an MLP on three transmon
-types from the Qiskit Metal library: interdigitated, transmon pocket and starmon.
-
 ## Citation
 
 If you use this code, please cite:
