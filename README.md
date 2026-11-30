@@ -13,15 +13,10 @@ types from the Qiskit Metal library: interdigitated, transmon pocket and starmon
 
 If you use this code, please cite:
 
-```bibtex
-@inproceedings{nugraha2023transmon,
-  title     = {Machine Learning-Based Predictive Modeling for Designing Transmon Superconducting Qubits},
-  author    = {Nugraha, Ferris Prima and Shao, Qiming},
-  booktitle = {2023 IEEE International Conference on Quantum Computing and Engineering (QCE)},
-  year      = {2023},
-  doi       = {10.1109/QCE57702.2023.00154}
-}
-```
+Ferris Prima Nugraha and Qiming Shao. Machine learning-based predictive modeling
+for designing transmon superconducting qubits. In 2023 IEEE International
+Conference on Quantum Computing and Engineering (QCE), 2023.
+[doi:10.1109/QCE57702.2023.00154](https://doi.org/10.1109/QCE57702.2023.00154)
 
 ## Setup
 
